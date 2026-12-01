@@ -820,7 +820,7 @@ function drawDetections(detections) {
     const w = ((xmax - xmin) / 1000) * renderWidth;
     const h = ((ymax - ymin) / 1000) * renderHeight;
 
-    ctx.strokeStyle = "#28A6A5";
+    ctx.strokeStyle = "#00ffff";
     ctx.lineWidth = 3;
     ctx.strokeRect(x, y, w, h);
 
@@ -831,10 +831,10 @@ function drawDetections(detections) {
     const badgeH = 20;
     const badgeY = y > badgeH + 3 ? y - badgeH - 3 : y + 3;
 
-    ctx.fillStyle = "rgba(40, 166, 165, 0.94)";
+    ctx.fillStyle = "rgba(0, 255, 255, 0.9)";
     ctx.fillRect(x, badgeY, badgeW, badgeH);
 
-    ctx.fillStyle = "#FFFFFF";
+    ctx.fillStyle = "#082627";
     ctx.fillText(labelText, x + 6, badgeY + 14);
 
     const objectName = (det.label || currentFinalizedKeyword || "未分類").trim();
